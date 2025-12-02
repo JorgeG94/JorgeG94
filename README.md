@@ -4,7 +4,9 @@ Welcome to my GitHub profile!
 
 ## 🧪 About Me
 
-I’m an experimental chemist turned computational chemist turned computational scientist—now diving deep into the realms of weather, climate, and geophysics. My journey spans laboratories, data centers, and everything in between.
+I am originally from Tampico, Tamaulipas in Mexico. 🇲🇽 
+
+I’m an experimental chemist turned computational chemist turned computational scientist—now diving deep into the realms of weather, climate, and geophysics. I've gone from Tampico, to Puebla, to Iowa 🌽🇺🇸 , to the Australian Capital Territory 🇦🇺
 
 ## 🔬 Current Work
 
@@ -21,23 +23,25 @@ I’m an experimental chemist turned computational chemist turned computational 
 ## 🛠️ Skills
 
 - HPC & Supercomputing
+- Molecular Quantum Chemistry 
 - Climate and weather simulation
-- Scientific programming: Fortran, C/C++
-- Numerical methods & performance optimization
+- Scientific programming: Fortran, C/C++, Julia, Python 
+- Performance optimization
 
 ## 🎯 Goals
 
 - Break new ground in GPU-for-Fortran workflows
-- Bridge HPC innovations with scientific discovery
+- Become _the_ expert in Fortran in the Southern Hemisphere
+- Win another Gordon Bell prize 
 
 ## 🧑‍🎨 Hobbies & Fun Facts
 
 - Reading, running, and cycling
-- Painting Warhammer miniatures
-- Playing Magic: The Gathering
+- Painting Warhammer 40k miniatures (Sisters, and Emperor's Children)
+- Playing Magic: The Gathering  (I play [Selvala, Heart of the Wilds](https://edhrec.com/commanders/selvala-heart-of-the-wilds); and [Godzilla](https://edhrec.com/commanders/godzilla-king-of-the-monsters))
+- I really dislike Python (but respect it)
 
 ---
 
-Feel free to connect or check out my repos related to HPC, climate science, and Fortran optimization!
+Feel free to connect or check out my repos related to HPC, climate science, quantum chemistry, and Fortran optimization! 
 
-![Jorge's github stats](https://github-readme-stats.vercel.app/api?username=JorgeG94&show_icons=true&theme=dark)
