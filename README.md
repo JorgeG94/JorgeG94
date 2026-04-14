@@ -20,19 +20,6 @@ I’m an experimental chemist turned computational chemist turned computational 
   **Fortran** (my favorite), **C**, **C++** (despite our differences!)
 - Making GPU acceleration accessible from Fortran, and exploring its capabilities as far as possible
 
-## 🛠️ Skills
-
-- HPC & Supercomputing
-- Molecular Quantum Chemistry 
-- Climate and weather simulation
-- Scientific programming: Fortran, C/C++, Julia, Python 
-- Performance optimization
-
-## 🎯 Goals
-
-- Break new ground in GPU-for-Fortran workflows
-- Become _the_ expert in Fortran in the Southern Hemisphere
-- Win another Gordon Bell prize 
 
 ## 🧑‍🎨 Hobbies & Fun Facts
 
