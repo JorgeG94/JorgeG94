@@ -4,7 +4,7 @@ Welcome to my GitHub profile!
 
 ## About Me
 
-I am originally from Tampico, Tamaulipas in Mexico. 🇲🇽 
+I am originally from Mexico. 🇲🇽 
 
 I’m an experimental chemist turned computational chemist turned computational scientist—now diving deep into the realms of weather, climate, and geophysics. I've gone from Tampico, to Puebla, to Iowa 🌽🇺🇸 , to the Australian Capital Territory 🇦🇺
 
