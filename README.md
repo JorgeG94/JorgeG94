@@ -13,8 +13,7 @@ I am a computational chemist cosplaying as a physical oceanographer.
 
 ## Technical Interests
 
-- Massively parallel architectures & HPC, especially with compiled languages:  
-  **Fortran** (my favorite), **C**, **C++** (despite our differences!)
+- Massively parallel architectures & HPC
 - Making GPU acceleration accessible from Fortran, and exploring its capabilities as far as possible
 
 ---
